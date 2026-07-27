@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.env/
+
+# Output files
+output/charts/
+output/report.md
+
+# Dataset (optional)
+data/raw/jobs.csv
+
+# VS Code
+.vscode/
