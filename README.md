@@ -255,9 +255,3 @@ Suggested Resume Improvements
 B.Tech Artificial Intelligence
 
 SVNIT Surat
-
----
-
-# License
-
-This project is intended for educational and portfolio purposes.
