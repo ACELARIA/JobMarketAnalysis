@@ -29,8 +29,8 @@ This project analyzes a dataset of real-world job postings to identify the most 
 | 4 | Sql | 8 |
 | 5 | Javascript | 5 |
 | 6 | React | 5 |
-| 7 | Css | 4 |
-| 8 | Html | 4 |
+| 7 | Html | 4 |
+| 8 | Css | 4 |
 | 9 | Data Visualization | 4 |
 | 10 | Angular | 3 |
 | 11 | Azure | 3 |
@@ -123,7 +123,7 @@ This project analyzes a dataset of real-world job postings to identify the most 
 - Dataset Size : **201 jobs**
 - Skills Identified : **24**
 - Match Score : **42%**
-- Report Generated : **27-07-2026 20:09:58**
+- Report Generated : **28-07-2026 08:53:10**
 
 ---
 
